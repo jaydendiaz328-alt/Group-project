@@ -7,6 +7,7 @@ using namespace std;
 int main()
 {
 
+cout << "====GRADE BOOK MANAGER====" << endl;
 cout <<"1: Display student names"<< endl << "2: Add new student" << endl << "3: Remove a student" << endl;
 cout <<"4: Display student grades" << endl<< "5: Add a students grade"<<endl<<"6: Remove a students grade"<<endl;
 cout <<"7: Display students stats" << endl;
@@ -36,7 +37,7 @@ for (int i = 0; i < 7; i++){
 if (choice == 3){
     cout << "Remove a student: " << endl;
     students.pop_back();
-for (int i = 0; i < 7; i++){
+for (int i = 0; i < 5; i++){
     cout << students[i] << endl;
  }
 }
@@ -44,18 +45,19 @@ for (int i = 0; i < 7; i++){
 if (choice == 4){
     cout << "Student grades: " << endl;
 for (int i = 0; i < 6; i++){
-    cout << students[i] <<" | Grades: " << grades[i] <<" | "<< grades2[i] << endl; 
+    cout << students[i] <<" | Exam scores: " << grades[i] <<" | "<< grades2[i] << endl; 
     
  }
 }
    
 if (choice == 5){
 double NG;
-cin >> NG;
+
     cout << "Add a new grade for student: "<< endl;
+    cin >> NG;
     grades.push_back(NG);
 for (int i = 0; i < 7; i++){
-    cout << grades[i] << endl;
+    cout << students[i] << " " << grades[i]<< " | " << grades2[i] << endl;
  }
 }
 
@@ -63,7 +65,7 @@ if (choice == 6){
     cout <<"Remove a students grade" << endl;
     grades.pop_back();
     for (int i = 0; i < 6; i++){
-    cout << grades[i] << endl;
+    cout <<students[i] <<" " << grades[i] << endl;
  }
 }
 
@@ -87,7 +89,7 @@ else if (averages <= 89){
 else if (averages >= 90){
     average = "A";
 }
- cout <<students[i]<<  " | Assignment 1: "<<grades[i] << " | Assignment 2: "<< grades2[i] << " | Average: " << average <<  endl;
+ cout <<students[i]<<  " | Exam 1: "<<grades[i] << " | Exam 2: "<< grades2[i] << " | Average: " << average <<  endl;
  
  }
 }
